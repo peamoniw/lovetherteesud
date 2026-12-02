@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="มีคำถามเล็ก ๆ ที่อยากถามเธอ 💗"
+    />
+    <meta name="theme-color" content="#fff1f4" />
+    <title>มีอะไรอยากถาม 💌</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <span class="floaty floaty--heart">♡</span>
+      <span class="floaty floaty--star">✦</span>
+      <span class="floaty floaty--sparkle">✧</span>
+      <span class="floaty floaty--heart floaty--second">♥</span>
+      <span class="floaty floaty--star floaty--second">✧</span>
+      <span class="floaty floaty--sparkle floaty--second">✦</span>
+      <span class="floaty floaty--heart floaty--third">♡</span>
+      <span class="floaty floaty--star floaty--third">✦</span>
+    </div>
+
+    <main class="page">
+      <section class="love-card" aria-labelledby="question">
+        <div class="envelope" aria-hidden="true">💌</div>
+        <p class="eyebrow">a little question for you</p>
+        <h1 id="question">เธอชอบเค้ามั้ย? <span aria-hidden="true">♡</span></h1>
+        <p class="prompt" id="prompt">ลองตอบตามความรู้สึกดูสิ :D</p>
+
+        <div class="buttons" id="buttons">
+          <button class="button button--maybe" id="maybe-button" type="button">
+            คิดดูก่อนนะ 🤔
+          </button>
+          <button class="button button--yes" id="yes-button" type="button">
+            ชอบสิ 💗
+          </button>
+        </div>
+
+        <p class="card-footer" id="card-footer" aria-hidden="true">
+          made with a little bit of love <span>♡</span>
+        </p>
+      </section>
+      <div class="effects" id="effects" aria-hidden="true"></div>
+      <div class="sr-only" id="announcement" aria-live="polite"></div>
+    </main>
+  </body>
+</html>
